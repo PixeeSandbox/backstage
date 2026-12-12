@@ -51,7 +51,7 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/core-compat-api": "workspace:^",
+    "@backstage/core-compat-api": "0.0.0",
     "@backstage/core-components": "workspace:^",
     "@backstage/core-plugin-api": "workspace:^",
     "@backstage/errors": "workspace:^",
@@ -72,9 +72,9 @@
   "devDependencies": {
     "@backstage/cli": "workspace:^",
     "@backstage/core-app-api": "workspace:^",
-    "@backstage/dev-utils": "workspace:^",
+    "@backstage/dev-utils": "0.1.1",
     "@backstage/plugin-signals": "workspace:^",
-    "@backstage/test-utils": "workspace:^",
+    "@backstage/test-utils": "0.1.1",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.0.0",
     "@testing-library/user-event": "^14.0.0",
