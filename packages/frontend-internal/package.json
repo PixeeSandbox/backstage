@@ -23,16 +23,16 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/frontend-plugin-api": "workspace:^",
+    "@backstage/frontend-plugin-api": "0.0.0",
     "@backstage/types": "workspace:^",
     "@backstage/version-bridge": "workspace:^",
     "zod": "^3.22.4"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
-    "@backstage/frontend-app-api": "workspace:^",
+    "@backstage/cli": "0.1.1",
+    "@backstage/frontend-app-api": "0.0.0",
     "@backstage/frontend-test-utils": "workspace:^",
-    "@backstage/test-utils": "workspace:^",
+    "@backstage/test-utils": "0.1.1",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.0.0"
   }
