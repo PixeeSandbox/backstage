@@ -120,7 +120,7 @@
     "yaml": "^2.7.0"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:*",
+    "@backstage/cli": "0.37.0",
     "@backstage/codemods": "workspace:*",
     "@backstage/create-app": "workspace:*",
     "@backstage/e2e-test-utils": "workspace:*",
