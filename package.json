@@ -125,7 +125,7 @@
     "@backstage/create-app": "workspace:*",
     "@backstage/e2e-test-utils": "workspace:*",
     "@backstage/eslint-plugin": "workspace:*",
-    "@backstage/repo-tools": "workspace:*",
+    "@backstage/repo-tools": "0.1.0",
     "@changesets/cli": "^2.14.0",
     "@octokit/rest": "^19.0.3",
     "@playwright/test": "^1.32.3",
