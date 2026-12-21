@@ -33,17 +33,17 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
     "@backstage/config": "workspace:^",
     "@backstage/plugin-auth-node": "workspace:^",
-    "@backstage/types": "workspace:^",
+    "@backstage/types": "0.1.1",
     "luxon": "^3.4.3",
     "openid-client": "^5.4.3"
   },
   "devDependencies": {
     "@backstage/backend-defaults": "workspace:^",
-    "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
+    "@backstage/cli": "0.1.1",
     "@backstage/plugin-auth-backend": "workspace:^",
     "cookie-parser": "^1.4.6",
     "express": "^4.18.2",
