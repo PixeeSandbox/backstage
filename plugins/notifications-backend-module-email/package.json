@@ -52,7 +52,7 @@
     "p-throttle": "^4.1.1"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
     "@backstage/cli": "workspace:^",
     "@types/nodemailer": "^6.4.14"
   },
