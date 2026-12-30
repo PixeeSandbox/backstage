@@ -47,7 +47,7 @@
     "yaml": "^2.1.1"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
     "@backstage/cli": "workspace:^",
     "openapi-types": "^12.0.0"
   }
