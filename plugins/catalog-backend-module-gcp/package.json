@@ -59,7 +59,7 @@
     "@google-cloud/container": "^5.0.0"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
     "@backstage/cli": "workspace:^"
   },
   "configSchema": "config.d.ts"
