@@ -40,6 +40,6 @@
     "@backstage/plugin-permission-common": "workspace:^"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^"
+    "@backstage/cli": "0.1.1"
   }
 }
