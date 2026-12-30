@@ -54,7 +54,7 @@
     "@backstage/core-components": "workspace:^",
     "@backstage/core-plugin-api": "workspace:^",
     "@backstage/frontend-plugin-api": "workspace:^",
-    "@backstage/plugin-signals-react": "workspace:^",
+    "@backstage/plugin-signals-react": "0.0.1",
     "@backstage/theme": "workspace:^",
     "@backstage/types": "workspace:^",
     "@material-ui/core": "^4.12.4",
@@ -64,10 +64,10 @@
     "uuid": "^11.0.0"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.1.1",
     "@backstage/core-app-api": "workspace:^",
-    "@backstage/dev-utils": "workspace:^",
-    "@backstage/test-utils": "workspace:^",
+    "@backstage/dev-utils": "0.1.1",
+    "@backstage/test-utils": "0.1.1",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.0.0",
     "@testing-library/user-event": "^14.0.0",
