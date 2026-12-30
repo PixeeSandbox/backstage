@@ -50,7 +50,7 @@
     "p-throttle": "^4.1.1"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
     "@backstage/cli": "workspace:^",
     "@backstage/plugin-catalog-node": "workspace:^",
     "@backstage/test-utils": "workspace:^",
