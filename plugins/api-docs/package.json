@@ -62,7 +62,7 @@
     "@backstage/plugin-catalog": "workspace:^",
     "@backstage/plugin-catalog-common": "workspace:^",
     "@backstage/plugin-catalog-react": "workspace:^",
-    "@backstage/plugin-permission-react": "workspace:^",
+    "@backstage/plugin-permission-react": "0.1.0",
     "@graphiql/react": "^0.23.0",
     "@material-ui/core": "^4.12.2",
     "@material-ui/icons": "^4.9.1",
@@ -75,9 +75,9 @@
     "swagger-ui-react": "^5.0.0"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.1.1",
     "@backstage/core-app-api": "workspace:^",
-    "@backstage/dev-utils": "workspace:^",
+    "@backstage/dev-utils": "0.1.1",
     "@backstage/test-utils": "workspace:^",
     "@testing-library/dom": "^10.0.0",
     "@testing-library/jest-dom": "^6.0.0",
