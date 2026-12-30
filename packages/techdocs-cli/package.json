@@ -44,8 +44,8 @@
     "watch": "./src"
   },
   "dependencies": {
-    "@backstage/backend-defaults": "workspace:^",
-    "@backstage/catalog-model": "workspace:^",
+    "@backstage/backend-defaults": "0.1.0",
+    "@backstage/catalog-model": "0.1.1",
     "@backstage/cli-common": "workspace:^",
     "@backstage/config": "workspace:^",
     "@backstage/plugin-techdocs-node": "workspace:^",
@@ -58,7 +58,7 @@
     "winston": "^3.2.1"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.36.0",
     "@types/commander": "^2.12.2",
     "@types/fs-extra": "^11.0.0",
     "@types/http-proxy": "^1.17.4",
