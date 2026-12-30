@@ -33,15 +33,15 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
-    "@backstage/config": "workspace:^",
-    "@backstage/plugin-catalog-backend-module-github": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
+    "@backstage/config": "0.1.1",
+    "@backstage/plugin-catalog-backend-module-github": "0.1.0",
     "@backstage/plugin-catalog-node": "workspace:^",
     "@backstage/plugin-events-node": "workspace:^"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
+    "@backstage/cli": "0.36.0",
     "luxon": "^3.0.0"
   }
 }
