@@ -48,11 +48,11 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
-    "@backstage/config": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
+    "@backstage/config": "0.1.1",
     "@backstage/integration-aws-node": "workspace:^",
-    "@backstage/plugin-search-backend-node": "workspace:^",
-    "@backstage/plugin-search-common": "workspace:^",
+    "@backstage/plugin-search-backend-node": "0.1.2",
+    "@backstage/plugin-search-common": "0.3.1",
     "@elastic/elasticsearch": "^7.13.0",
     "@opensearch-project/opensearch": "^2.2.1",
     "aws4": "^1.12.0",
@@ -62,7 +62,7 @@
   },
   "devDependencies": {
     "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.36.0",
     "@elastic/elasticsearch-mock": "^1.0.0",
     "@short.io/opensearch-mock": "^0.4.0"
   },
