@@ -35,13 +35,13 @@
   },
   "dependencies": {
     "@backstage/core-components": "workspace:^",
-    "@backstage/core-plugin-api": "workspace:^",
+    "@backstage/core-plugin-api": "0.1.0",
     "@backstage/frontend-plugin-api": "workspace:^",
     "@material-ui/core": "^4.12.2",
     "@material-ui/icons": "^4.9.1"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.36.0",
     "@backstage/frontend-defaults": "workspace:^",
     "@types/react": "^18.0.0",
     "react": "^18.0.2",
