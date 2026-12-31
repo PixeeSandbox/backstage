@@ -31,7 +31,7 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/core-components": "workspace:^",
+    "@backstage/core-components": "0.1.0",
     "@backstage/core-plugin-api": "workspace:^",
     "@backstage/types": "workspace:^",
     "@backstage/version-bridge": "workspace:^",
@@ -41,10 +41,10 @@
     "zod-to-json-schema": "^3.21.4"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.25.2",
     "@backstage/frontend-app-api": "workspace:^",
-    "@backstage/frontend-test-utils": "workspace:^",
-    "@backstage/test-utils": "workspace:^",
+    "@backstage/frontend-test-utils": "0.1.0",
+    "@backstage/test-utils": "0.1.1",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.0.0",
     "@types/react": "^18.0.0",
