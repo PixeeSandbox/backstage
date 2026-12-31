@@ -54,12 +54,12 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
     "@backstage/catalog-model": "workspace:^",
     "@backstage/errors": "workspace:^",
     "@backstage/integration": "workspace:^",
-    "@backstage/plugin-scaffolder-common": "workspace:^",
-    "@backstage/types": "workspace:^",
+    "@backstage/plugin-scaffolder-common": "0.1.0",
+    "@backstage/types": "0.1.1",
     "@isomorphic-git/pgp-plugin": "^0.0.7",
     "concat-stream": "^2.0.0",
     "fs-extra": "^11.2.0",
@@ -75,8 +75,8 @@
     "zod-to-json-schema": "^3.20.4"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
+    "@backstage/cli": "0.25.2",
     "@backstage/config": "workspace:^",
     "@types/lodash": "^4.14.151"
   }
