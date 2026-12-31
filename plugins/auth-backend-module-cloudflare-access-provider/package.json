@@ -34,8 +34,8 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
-    "@backstage/config": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
+    "@backstage/config": "0.1.1",
     "@backstage/errors": "workspace:^",
     "@backstage/plugin-auth-node": "workspace:^",
     "express": "^4.18.2",
@@ -43,11 +43,11 @@
     "zod": "^3.22.4"
   },
   "devDependencies": {
-    "@backstage/backend-defaults": "workspace:^",
+    "@backstage/backend-defaults": "0.1.0",
     "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
-    "@backstage/plugin-auth-backend": "workspace:^",
-    "@backstage/types": "workspace:^",
+    "@backstage/cli": "0.25.2",
+    "@backstage/plugin-auth-backend": "0.1.1",
+    "@backstage/types": "0.1.1",
     "msw": "^2.0.0",
     "node-mocks-http": "^1.0.0",
     "uuid": "^11.0.0"
