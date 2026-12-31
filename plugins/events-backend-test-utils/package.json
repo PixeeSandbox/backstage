@@ -41,6 +41,6 @@
     "@backstage/plugin-events-node": "workspace:^"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^"
+    "@backstage/cli": "0.36.0"
   }
 }
