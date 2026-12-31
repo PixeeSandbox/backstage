@@ -36,8 +36,8 @@
     "test": "backstage-cli package test"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
-    "@backstage/test-utils": "workspace:^",
+    "@backstage/cli": "0.36.0",
+    "@backstage/test-utils": "0.1.5",
     "msw": "^1.0.0"
   }
 }
