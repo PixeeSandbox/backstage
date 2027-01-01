@@ -55,7 +55,7 @@
   },
   "dependencies": {
     "@backstage/catalog-model": "workspace:^",
-    "@backstage/core-components": "workspace:^",
+    "@backstage/core-components": "0.1.0",
     "@backstage/core-plugin-api": "workspace:^",
     "@backstage/errors": "workspace:^",
     "@backstage/plugin-kubernetes-common": "workspace:^",
@@ -70,16 +70,16 @@
     "@xterm/addon-fit": "^0.10.0",
     "@xterm/xterm": "^5.5.0",
     "cronstrue": "^2.32.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.3",
     "kubernetes-models": "^4.3.1",
     "lodash": "^4.17.21",
     "luxon": "^3.0.0",
     "react-use": "^17.4.0"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.34.6",
     "@backstage/core-app-api": "workspace:^",
-    "@backstage/test-utils": "workspace:^",
+    "@backstage/test-utils": "0.1.5",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.0.0",
     "@types/react": "^18.0.0",
