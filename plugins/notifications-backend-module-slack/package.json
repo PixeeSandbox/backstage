@@ -34,8 +34,8 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
-    "@backstage/catalog-model": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
+    "@backstage/catalog-model": "0.1.1",
     "@backstage/config": "workspace:^",
     "@backstage/errors": "workspace:^",
     "@backstage/plugin-catalog-node": "workspace:^",
@@ -50,8 +50,8 @@
     "p-throttle": "^4.1.1"
   },
   "devDependencies": {
-    "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
+    "@backstage/backend-test-utils": "0.1.1",
+    "@backstage/cli": "0.25.2",
     "@backstage/plugin-catalog-node": "workspace:^",
     "@backstage/test-utils": "workspace:^",
     "@faker-js/faker": "^8.4.1",
