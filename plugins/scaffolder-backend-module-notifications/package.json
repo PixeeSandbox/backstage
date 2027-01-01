@@ -33,14 +33,14 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-plugin-api": "workspace:^",
+    "@backstage/backend-plugin-api": "0.1.0",
     "@backstage/plugin-notifications-common": "workspace:^",
-    "@backstage/plugin-notifications-node": "workspace:^",
+    "@backstage/plugin-notifications-node": "0.0.1",
     "@backstage/plugin-scaffolder-node": "workspace:^",
     "yaml": "^2.0.0"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.25.2",
     "@backstage/plugin-scaffolder-node-test-utils": "workspace:^"
   }
 }
