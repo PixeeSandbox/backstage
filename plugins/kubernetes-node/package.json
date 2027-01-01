@@ -41,17 +41,17 @@
     "@backstage/backend-plugin-api": "workspace:^",
     "@backstage/catalog-model": "workspace:^",
     "@backstage/plugin-kubernetes-common": "workspace:^",
-    "@backstage/types": "workspace:^",
+    "@backstage/types": "0.1.1",
     "@kubernetes/client-node": "1.1.2",
     "node-fetch": "^2.7.0",
     "winston": "^3.2.1"
   },
   "devDependencies": {
     "@backstage/backend-app-api": "workspace:^",
-    "@backstage/backend-defaults": "workspace:^",
+    "@backstage/backend-defaults": "0.1.0",
     "@backstage/backend-test-utils": "workspace:^",
-    "@backstage/cli": "workspace:^",
-    "@backstage/plugin-kubernetes-backend": "workspace:^",
+    "@backstage/cli": "0.34.6",
+    "@backstage/plugin-kubernetes-backend": "0.18.6",
     "msw": "^1.3.1",
     "supertest": "^7.0.0"
   }
