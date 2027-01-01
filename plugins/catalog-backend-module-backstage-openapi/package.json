@@ -33,11 +33,11 @@
     "test": "backstage-cli package test"
   },
   "dependencies": {
-    "@backstage/backend-openapi-utils": "workspace:^",
-    "@backstage/backend-plugin-api": "workspace:^",
+    "@backstage/backend-openapi-utils": "0.0.1",
+    "@backstage/backend-plugin-api": "0.1.0",
     "@backstage/catalog-model": "workspace:^",
     "@backstage/config": "workspace:^",
-    "@backstage/errors": "workspace:^",
+    "@backstage/errors": "0.1.1",
     "@backstage/plugin-catalog-node": "workspace:^",
     "cross-fetch": "^4.0.0",
     "lodash": "^4.17.21",
@@ -46,7 +46,7 @@
     "yaml": "^2.7.0"
   },
   "devDependencies": {
-    "@backstage/cli": "workspace:^",
+    "@backstage/cli": "0.25.2",
     "openapi3-ts": "^3.1.2"
   },
   "configSchema": "config.d.ts"
